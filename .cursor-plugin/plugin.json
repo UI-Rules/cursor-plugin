@@ -1,0 +1,23 @@
+{
+  "name": "ui-rules",
+  "displayName": "UI Rules",
+  "version": "1.0.0",
+  "description": "Give Cursor your brand's guidelines and design system, so what it builds is on brand, and manage your rules from the same chat.",
+  "author": {
+    "name": "UI Rules",
+    "email": "info@uirules.com"
+  },
+  "homepage": "https://uirules.com",
+  "repository": "https://github.com/UI-Rules/cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "design-system",
+    "brand-guidelines",
+    "design-tokens",
+    "ui",
+    "tailwind",
+    "shadcn",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg"
+}
