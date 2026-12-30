@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.UI-Rules/ui-rules",
+  "title": "UI Rules",
+  "description": "Give your AI your brand guidelines and design tokens so what it builds stays on brand.",
+  "websiteUrl": "https://uirules.com",
+  "icons": [
+    {
+      "src": "https://uirules.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://uirules.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/UI-Rules/cursor-plugin",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.uirules.com/mcp"
+    }
+  ]
+}
